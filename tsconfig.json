@@ -1,12 +1,13 @@
 {
     "compilerOptions": {
         "target": "es2022",
-        "module": "commonjs",
-        "moduleResolution": "node",
+        "module": "node16",
+        "moduleResolution": "node16",
         "outDir": "out",
         "lib": ["es2022"],
         "sourceMap": true,
         "skipLibCheck": true,
+        "esModuleInterop": true,
         "resolveJsonModule": true,
     },
     "exclude": [

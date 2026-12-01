@@ -10,7 +10,7 @@ suite('GaugeClients', () => {
         let pr = join(tmpdir(), 'gauge');
         let gaugeProject = new GaugeProject(pr, { langauge: 'java', plugins: {} });
         let clients = new GaugeClients();
-        clients.set(pr, { project: gaugeProject, client: new LanguageClient("gauge", null, null) });
+        clients.set(pr, { project: gaugeProject, client: new LanguageClient("gauge", null, {}) });
         assert.equal(clients.get(pr).project, gaugeProject);
     });
 
@@ -19,7 +19,7 @@ suite('GaugeClients', () => {
         let spec = join(pr, "specs", "example.spec");
         let gaugeProject = new GaugeProject(pr, { langauge: 'java', plugins: {} });
         let clients = new GaugeClients();
-        clients.set(pr, { project: gaugeProject, client: new LanguageClient("gauge", null, null) });
+        clients.set(pr, { project: gaugeProject, client: new LanguageClient("gauge", null, {}) });
         assert.ok(clients.get(pr));
         assert.equal(clients.get(spec).project, gaugeProject);
     });
@@ -30,7 +30,7 @@ suite('GaugeClients', () => {
         let spec = join(tmp, "gauge2", "foo.spec");
         let gaugeProject = new GaugeProject(pr, { langauge: 'java', plugins: {} });
         let clients = new GaugeClients();
-        clients.set(pr, { project: gaugeProject, client: new LanguageClient("gauge", null, null) });
+        clients.set(pr, { project: gaugeProject, client: new LanguageClient("gauge", null, {}) });
         assert.ok(clients.get(spec) === undefined);
     });
 

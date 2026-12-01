@@ -14,7 +14,7 @@ import { OutputChannel } from './outputChannel';
 import { ExecutionConfig } from './executionConfig';
 import { CLI } from '../cli';
 import { join, relative, extname } from 'path';
-import * as psTree from 'ps-tree';
+import psTree from 'ps-tree';
 import {
     LineTextProcessor, DebuggerAttachedEventProcessor, DebuggerNotAttachedEventProcessor, ReportEventProcessor
 } from './lineProcessors';

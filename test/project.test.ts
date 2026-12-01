@@ -1,7 +1,7 @@
 import * as assert from 'assert';
 import { tmpdir } from 'os';
 import { createSandbox } from 'sinon';
-import * as child_process from 'child_process';
+import child_process from 'child_process';
 import { join } from 'path';
 import { GaugeProject } from '../src/project/gaugeProject';
 import { MavenProject } from '../src/project/mavenProject';
